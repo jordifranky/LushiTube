@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+Werkzeug>=3.0,<4
+requests>=2.31,<3
+yt-dlp[default]>=2025.1.1
+gunicorn>=23,<24
+bgutil-ytdlp-pot-provider==2.0.0
